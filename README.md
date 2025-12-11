@@ -43,6 +43,19 @@ export default defineConfig([
 ])
 ```
 
+## Frontend structure
+
+```
+src/
+├─ api/          # Fetch helpers và cấu hình endpoint
+├─ components/   # Thành phần giao diện dùng lại
+├─ hooks/        # Custom hooks
+├─ layouts/      # Các khung bố cục trang
+├─ pages/        # Screens/route-level components
+├─ types/        # Kiểu dùng chung
+└─ assets/       # Hình ảnh, biểu tượng
+```
+
 You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
 ```js
